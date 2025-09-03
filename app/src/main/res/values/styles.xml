@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SLIIT" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.SLIIT" parent="Base.Theme.SLIIT" />
+
+    <!-- Custom Mood Task App theme -->
+    <style name="Theme.MoodTaskApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary branding color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- Secondary branding color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnBackground">@color/on_background</item>
+
+        <!-- Accent -->
+        <item name="colorAccent">@color/accent</item>
+
+        <!-- Status bar / nav bar -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+</resources>

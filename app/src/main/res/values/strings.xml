@@ -1,0 +1,145 @@
+<resources>
+    <!-- splash -->
+    <string name="app_name">SLIIT</string>
+    <string name="name">MOODAURA</string>
+    <string name="intro_title">Plan Tasks \nThat Fit Your Mood</string>
+    <string name="title">Stay motivated and organize your day effortlessly</string>
+    <string name="btnGetStarted">Get Started</string>
+    <!-- Onboarding1 -->
+    <string name="TrackYourMood">Track Your Mood</string>
+    <string name="des">Log your daily mood and keep track of your emotions with ease</string>
+    <string name="next">Next</string>
+    <!-- Onboarding2 -->
+    <string name="organize">Organize Your Tasks</string>
+    <string name="ease">Easily add, manage, and check off tasks with a clean interface</string>
+    <string name="next1">Next</string>
+    <!-- Onboarding3 -->
+    <string name="onboard3.1">See Your Progress</string>
+    <string name="onboard3.2">Visualize mood patterns and completed tasks to stay motivated</string>
+    <string name="onboard3.3">Next</string>
+    <!-- login -->
+    <string name="l1">Welcome Back!</string>
+    <string name="l2">Sign in to manage your moods and tasks</string>
+    <string name="l3">Email</string>
+    <string name="l4">Password</string>
+    <string name="l5">Forgot Password?</string>
+    <string name="l6">or continue with</string>
+    <string name="l7">Dont have an account?</string>
+    <string name="l8">Sign Up</string>
+    <!-- Register -->
+    <string name="r1">Create Account</string>
+    <string name="r2">Sign up to start managing your moods and tasks</string>
+    <string name="r3">Sign Up</string>
+    <string name="r4">or continue with</string>
+    <string name="r5">Already have an account?</string>
+    <string name="r6">Sign Up</string>
+
+    <string name="d1">Hello, Nethu 👋</string>
+    <string name="d2">Here’s your stress-free planner</string>
+    <string name="d3">Log Mood</string>
+    <string name="d4">Add Task</string>
+    <string name="d5">Your Mood Today</string>
+    <string name="d6">😊 Happy</string>
+    <string name="d7">Tasks</string>
+    <string name="d8">3 Pending</string>
+    <string name="d9">Your Tasks</string>
+    <string name="d10">Start a new hobby project (art, music, crafts, coding side-project)</string>
+    <string name="d11">Decorate or reorganize your workspace</string>
+    <string name="d12">Go for a walk, dance, or do an energetic workout</string>
+
+    <string name="a1">Add New Task</string>
+    <string name="a2">😀</string>
+    <string name="a3">😍</string>
+    <string name="a4">😎</string>
+    <string name="a5">😐</string>
+    <string name="a6">😞</string>
+    <string name="a7">😡</string>
+    <string name="a8">Save Task</string>
+
+    <string name="lm1">Log Your Mood</string>
+    <string name="lm2">😊</string>
+    <string name="lm3">Happy</string>
+    <string name="lm4">😢</string>
+    <string name="lm5">Sad</string>
+    <string name="lm6">😌</string>
+    <string name="lm7">Relaxed</string>
+    <string name="lm8">🤩</string>
+    <string name="lm9">Excited</string>
+    <string name="lm10">😫</string>
+    <string name="lm11">Stressed</string>
+    <string name="lm12">😐</string>
+    <string name="lm13">Neutral</string>
+    <string name="lm14">Save Mood</string>
+
+    <string name="mr1">Mood Re-check</string>
+    <string name="mr2">Take a moment to check in with yourself</string>
+    <string name="mr3">How are you feeling right now?</string>
+    <string name="mr4">😀 Happy</string>
+    <string name="mr5">😐 Neutral</string>
+    <string name="mr6">😢 Sad</string>
+    <string name="mr7">😫 Stressed</string>
+    <string name="mr8">Skip for now</string>
+
+    <string name="i1">My Mood</string>
+    <string name="i2">Suggested Tasks</string>
+    <string name="i3">Pick a task that matches your mood</string>
+    <string name="i4">Call a Friend ☎️</string>
+    <string name="i5">Reconnect and share your good vibes</string>
+    <string name="i6">Go for a Nature Walk 🌿</string>
+    <string name="i7">Enjoy fresh air and boost your energy</string>
+    <string name="i8">Dance to Music 🎶</string>
+    <string name="i9">Pick your favorite song and move freely</string>
+    <string name="i10">Try a New Recipe 🍳</string>
+    <string name="i11">Experiment in the kitchen and have fun</string>
+    <string name="i12">Capture the Moment 📸</string>
+    <string name="i13">Take a few happy photos or videos</string>
+    <string name="i14">Do a Random Act of Kindness 💖</string>
+    <string name="i15">Spread positivity by helping or surprising someone</string>
+    <string name="i16">See More Tasks</string>
+
+    <string name="p1">Progress Overview</string>
+    <string name="p2">4 tasks done</string>
+    <string name="p3">45 minutes focused</string>
+    <string name="p4">💡 You’re more productive when calm</string>
+    <string name="p5">Back to Home</string>
+
+    <string name="c1">Work on Task</string>
+    <string name="c2">Write daily reflection</string>
+    <string name="c3">10–15 min • Low pressure</string>
+    <string name="c4">Note down three things that went well today</string>
+    <string name="c5">Done</string>
+    <string name="c6">Nice job!</string>
+    <string name="c7">Small wins add up. Keep going</string>
+    <string name="c8">+10 points</string>
+    <string name="c9">Continue</string>
+
+    <string name="t1">Hello, Nethmi 👋</string>
+    <string name="t2">Today</string>
+    <string name="t3">Finish Assignment 😃</string>
+    <string name="t4">High</string>
+    <string name="t5">Due: 22 Aug 2025</string>
+    <string name="t6">Pending</string>
+    <string name="t7">Pomodoro Session 🎯</string>
+    <string name="t8">Medium</string>
+    <string name="t9">Due: 23 Aug 2025</string>
+    <string name="t10">In Progress</string>
+    <string name="t11">Take a Nature Walk 🌿</string>
+    <string name="t12">Medium</string>
+    <string name="t13">Due: 28 Aug 2025</string>
+    <string name="t14">Pending</string>
+    <string name="t15">Tomorrow</string>
+    <string name="t16">Short Power Nap 🌙</string>
+    <string name="t17">Low</string>
+    <string name="t18">Done</string>
+    <string name="t19">Completed</string>
+    <string name="t20">Start a Passion Project 🚀</string>
+    <string name="t21">High</string>
+    <string name="t22">Due: 26 Aug 2025</string>
+    <string name="t23">In progress</string>
+
+    <string name="f1">Focus Mode</string>
+    <string name="f2">Focus for 25 minutes and take a short break!</string>
+    <string name="f3">25:00</string>
+    <string name="f4">Start</string>
+    <string name="f5">Reset</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Radial Gradient background -->
+    <gradient
+        android:type="radial"
+        android:gradientRadius="600"
+        android:centerColor="#2E003E"
+        android:startColor="#2E003E"
+        android:endColor="#A55C8C" />
+
+    <!-- Rounded corners -->
+    <corners android:radius="50dp" />
+
+    <!-- Padding inside -->
+    <padding
+        android:left="16dp"
+        android:top="12dp"
+        android:right="16dp"
+        android:bottom="12dp" />
+</shape>

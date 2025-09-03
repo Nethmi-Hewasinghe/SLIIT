@@ -1,0 +1,59 @@
+<resources>
+    <!-- 🌐 Core Brand Colors -->
+    <color name="primary">#4A90E2</color>        <!-- Blue -->
+    <color name="primary_dark">#357ABD</color>
+    <color name="secondary">#50E3C2</color>      <!-- Teal/Green -->
+    <color name="accent">#FFB347</color>         <!-- Orange -->
+    <!-- ⚪ Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#7A7A7A</color>
+    <color name="surface">#F9F9F9</color>
+    <color name="background">#FFFFFF</color>
+    <color name="background_light">#F5F5F5</color>
+    <!-- 📝 Text Colors -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_surface">#000000</color>
+    <color name="on_background">#000000</color>
+    <color name="primaryTextColor">#333333</color>
+    <color name="secondaryTextColor">#777777</color>
+    <color name="white_translucent">#80FFFFFF</color>
+    <!-- ✅ Task List / Category Colors -->
+    <color name="happyMoodColor">#FFB74D</color>
+    <color name="focusedMoodColor">#64B5F6</color>
+    <color name="relaxedMoodColor">#81C784</color>
+    <!-- 🎭 Mood Colors -->
+    <color name="mood_happy">#FFD93B</color>
+    <color name="mood_sad">#5DADEC</color>
+    <color name="mood_stressed">#FF6B6B</color>
+    <color name="mood_relaxed">#6BCB77</color>
+    <color name="mood_neutral">#C4C4C4</color>
+    <color name="moodHappy">#FFEB3B</color>
+    <color name="moodNeutral">#9E9E9E</color>
+    <color name="moodSad">#03A9F4</color>
+    <!-- 🎨 Buttons -->
+    <color name="buttonColor">#4CAF50</color>
+    <!-- 🌑 Shadows -->
+    <color name="card_shadow">#1F000000</color>
+    <color name="app_bg">#FFF8F4</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#5E5E5E</color>
+    <color name="icon">#808080</color>
+    <color name="emoji_yellow">#FFCC4D</color>
+    <color name="iconn">#333333</color>
+    <color name="blue">#2196F3</color>
+    <color name="bg_light">#F5F5F5</color>
+    <color name="text_dark">#212121</color>
+    <color name="dividerColor">#1F000000</color> <!-- 12% black -->
+    <color name="backgroundColor">#FFFFFF</color>
+    <color name="icon_bg">#F3F4F6</color> <!-- light gray circle background -->
+    <color name="divider">#1F1F1F1F</color> <!-- subtle light gray divider -->
+    <color name="darkPurplePink">#8E24AA</color> <!-- dark purple -->
+    <color name="dark_gray">#555555</color>
+    <color name="light_gray">#CCCCCC</color>
+    <color name="light_purple">#D1C4E9</color> <!-- Example light purple -->
+    <color name="light_blue">#BBDEFB</color>
+    <color name="coral">#FF6F61</color>
+    <color name="btn">#dac2fe</color>
+</resources>
